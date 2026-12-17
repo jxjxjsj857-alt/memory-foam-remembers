@@ -10,6 +10,7 @@ LINE = (
 assert 1 <= len(LINE) <= 140
 assert LINE.endswith(".")
 assert "\n" not in LINE
+assert LINE.isascii()
 
 
 def main() -> None:
